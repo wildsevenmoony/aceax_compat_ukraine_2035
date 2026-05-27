@@ -1,0 +1,11 @@
+name = "ACE3 Arsenal Extended - Ukraine 2035";
+author = "Moony";
+description = "ACE Arsenal Extended compatibility for Ukraine 2035.";
+logo = "aceax_compat_ukraine_2035.paa";
+logoOver = "aceax_compat_ukraine_2035.paa";
+picture = "aceax_compat_ukraine_2035.paa";
+tooltip = "ACEAX Compat - Ukraine 2035";
+tooltipOwned = "ACEAX Compat - Ukraine 2035";
+overview = "Adds ACE Arsenal Extended category filters for Ukraine 2035 gear.";
+hideName = 0;
+hidePicture = 0;

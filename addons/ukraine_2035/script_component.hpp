@@ -1,0 +1,2 @@
+#define COMPONENT ukraine_2035
+#define COMPONENT_BEAUTIFIED Ukraine 2035

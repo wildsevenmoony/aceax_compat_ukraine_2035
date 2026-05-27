@@ -1,0 +1,27 @@
+[h1]ACE3 Arsenal Extended - Ukraine 2035[/h1]
+
+ACE Arsenal Extended compatibility for Ukraine 2035.
+
+This mod adds ACEAX model, type, camo, and variant groupings for Ukraine 2035 gear, making related weapons and equipment appear as compact selections in ACE Arsenal instead of long lists of individual classnames.
+
+[h2]Features[/h2]
+[list]
+[*] ACEAX groupings for Ukraine 2035 weapons and equipment.
+[*] Self-contained Ukraine 2035 gear families.
+[*] No gameplay balance changes.
+[*] No new assets.
+[/list]
+
+[h2]Requirements[/h2]
+[list]
+[*] CBA
+[*] ACE3
+[*] ACE3 Arsenal Extended
+[*] Ukraine 2035
+[/list]
+
+[h2]Notes[/h2]
+This compat was shamelessly created with the help of AI, then manually reviewed, edited, and tested.
+
+[h2]License[/h2]
+Licensed under the Arma Public License - No Derivatives.
